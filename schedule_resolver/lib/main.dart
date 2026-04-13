@@ -25,6 +25,7 @@ class ScheduleResolverApp extends StatelessWidget {
   Widget build(BuildContext context) {
     // TODO: Implement build
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: "Schedule Resolver",
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurpleAccent),

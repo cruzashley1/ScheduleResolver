@@ -24,7 +24,7 @@ class AiScheduleService extends ChangeNotifier {
 
 
     try {
-      final model = GenerativeModel(model: 'gemini-2.5-flash', apiKey: _apiKey);
+      final model =GenerativeModel(model: 'gemini-2.5-flash', apiKey: _apiKey);
       final taskJson = jsonEncode(tasks.map((t) => t.toJson()).toList());
       final prompt = '''
               
@@ -75,7 +75,7 @@ class AiScheduleService extends ChangeNotifier {
     return ScheduleAnalysis(
         conflicts: conflicts,
         rankedTasks: rankedTasks,
-        reccomendedSchedule: recommendedSchedule,
+        recommendedSchedule: recommendedSchedule,
         explanation: explanation);
   }
 
